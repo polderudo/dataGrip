@@ -1,28 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="DataSourceManagerImpl" format="xml" multifile-model="true">
-    <data-source source="LOCAL" name="postgres-new" group="Local" uuid="8feff584-cd53-4a26-8ce2-60ad91a9f4e5">
+    <data-source source="LOCAL" name="pg-new" group="Local" uuid="8feff584-cd53-4a26-8ce2-60ad91a9f4e5">
       <driver-ref>postgresql</driver-ref>
       <synchronize>true</synchronize>
       <jdbc-driver>org.postgresql.Driver</jdbc-driver>
       <jdbc-url>jdbc:postgresql://localhost:5434/postgres</jdbc-url>
       <working-dir>$ProjectFileDir$</working-dir>
     </data-source>
-    <data-source source="LOCAL" name="postgres-old" group="Local" uuid="09bcc2f6-a142-4f05-b5d9-8a82daf7cbd7">
+    <data-source source="LOCAL" name="pg-old" group="Local" uuid="09bcc2f6-a142-4f05-b5d9-8a82daf7cbd7">
       <driver-ref>postgresql</driver-ref>
       <synchronize>true</synchronize>
       <jdbc-driver>org.postgresql.Driver</jdbc-driver>
       <jdbc-url>jdbc:postgresql://localhost:5433/postgres</jdbc-url>
       <working-dir>$ProjectFileDir$</working-dir>
     </data-source>
-    <data-source source="LOCAL" name="postgres-1@polder" group="Live" uuid="3be77f0b-c013-47be-a74f-b39ac4fc4543">
+    <data-source source="LOCAL" name="pg-1@polder" group="Live" uuid="3be77f0b-c013-47be-a74f-b39ac4fc4543">
       <driver-ref>postgresql</driver-ref>
       <synchronize>true</synchronize>
       <jdbc-driver>org.postgresql.Driver</jdbc-driver>
       <jdbc-url>jdbc:postgresql://localhost:5434/postgres</jdbc-url>
       <working-dir>$ProjectFileDir$</working-dir>
     </data-source>
-    <data-source source="LOCAL" name="postgres-2@polder" group="Live" uuid="054ad877-6209-4349-96eb-78ab68dbc978">
+    <data-source source="LOCAL" name="pg-2@polder" group="Live" uuid="054ad877-6209-4349-96eb-78ab68dbc978">
       <driver-ref>postgresql</driver-ref>
       <synchronize>true</synchronize>
       <jdbc-driver>org.postgresql.Driver</jdbc-driver>
