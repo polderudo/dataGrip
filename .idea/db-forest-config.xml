@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="db-forest-configuration">
+    <data version="2">.
+	1:0:b3bf606e-6441-44f9-b267-70b6d8520781:Live
+	5:0:62795387-4a16-4a6a-92b8-35e293c6db2b:Stage
+	8:0:aa2c623f-574a-4080-90cd-4e49b35a8952:Local
+	----------------------------------------
+	2:1:3be77f0b-c013-47be-a74f-b39ac4fc4543
+	3:1:054ad877-6209-4349-96eb-78ab68dbc978
+	4:1:5d8d3ec1-7b21-40c1-a57e-130cdf49eab1
+	6:5:e8de84ae-c475-4b5a-8491-5da64df9e4c9
+	7:5:8aa3ddc7-fb04-41dc-a7c1-9a9adc61ddad
+	9:8:8feff584-cd53-4a26-8ce2-60ad91a9f4e5
+	10:8:09bcc2f6-a142-4f05-b5d9-8a82daf7cbd7
+		.</data>
+  </component>
+</project>
